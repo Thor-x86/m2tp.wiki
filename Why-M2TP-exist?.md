@@ -1,5 +1,3 @@
-# Why M2TP exist?
-
 When our team working on electrical automotive, we discovered some problems while utilizing CAN bus:
 1. Predefined device ID, especially when using products from different vendor
 2. Connection oriented (or stateful connection) is not available, only message oriented instead
