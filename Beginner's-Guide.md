@@ -6,7 +6,7 @@ There are general rules to obey, in order to use M2TP:
 - All devices can send in peer-to-peer mode and broadcast (a.k.a. topic) mode
 - In a M2TP network, only one leader device, the rest are member devices
 - Maximum 128 devices and 128 topics
-- Maximum data size 254 bytes for each transmit
+- Maximum data size 253 bytes for each transmit
 - For member devices, they are not storing other members' class name under the hood, so you have to handle it on your own
 
 # Usage Principle
