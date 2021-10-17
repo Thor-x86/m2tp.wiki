@@ -1,6 +1,6 @@
 This installation guide is only for Linux-based machine. We don't support Mac and Windows for now.
 
-# Installation
+Here's how to install M2TP Library:
 
 1. Go to [the latest release](https://github.com/Thor-x86/m2tp/releases) and download **linux-m2tp.zip** file
 2. Extract the downloaded **linux-m2tp.zip** file
