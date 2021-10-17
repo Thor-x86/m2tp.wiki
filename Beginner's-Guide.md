@@ -21,8 +21,8 @@ That's it! Now you can do other stuffs like reading sensors, processing data, se
 
 # Where do I start?
 
-- If you are developing on **Linux-based**, go to [latest release](https://github.com/Thor-x86/m2tp/releases) then download and extract **example_for_POSIX.zip**
-- If you are developing on **Arduino**, just open Arduino IDE then go to `File -> Examples -> Member-side M2TP` or `File -> Examples -> Leader-side M2TP`
+- If you are developing on **Linux-based**, [install](https://github.com/Thor-x86/m2tp/wiki/How-to-Install-(Linux)) and go to [latest release](https://github.com/Thor-x86/m2tp/releases) then download and extract **example_for_POSIX.zip**
+- If you are developing on **Arduino**, [install](https://github.com/Thor-x86/m2tp/wiki/How-to-Install-(Arduino)) and open Arduino IDE then go to `File -> Examples -> Member-side M2TP` or `File -> Examples -> Leader-side M2TP`
 
 # How do I send data to other device?
 
