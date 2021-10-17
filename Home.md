@@ -11,7 +11,7 @@ There is [CANOpen](https://github.com/CANopenNode/CANopenNode#readme) to solve t
 
 # Design Philosophy
 
-Thus, we develop a protocol with design philosophy **like mainstream chat messaging**. So, each device can:
+From that problems, we develop a protocol with design philosophy **like mainstream chat messaging**. So, each device can:
 - Talk to another device privately like **private chat** (Peer-to-peer)
 - or, Broadcast to a group of devices like **group chat** (Topic)
 
